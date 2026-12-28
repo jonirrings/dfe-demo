@@ -1,0 +1,11 @@
+# Rust
+/target
+
+# SQLite
+*.db
+*.db-journal
+
+# IDE
+.idea/
+.vscode/
+*.swp
